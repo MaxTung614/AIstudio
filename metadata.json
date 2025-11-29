@@ -1,0 +1,5 @@
+{
+  "name": "精灵图一键打包",
+  "description": "专业的帧序列打包工具，可将图片序列合并为单一的精灵图表，保持比例一致。包含 AI 驱动的角色分析功能。",
+  "requestFramePermissions": []
+}
